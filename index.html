@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#350c19">
+    <meta name="description" content="Frohe Weihnachten und ein gesundes neues Jahr 2027 wünscht das Team der Pflegedienst GRATIA GmbH.">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="de_DE">
+    <meta property="og:title" content="Weihnachten mit GRATIA · 2026/2027">
+    <meta property="og:description" content="Ein Weihnachtsgruß der Pflegedienst GRATIA GmbH für unsere Partnerinnen, Partner und ihre Teams.">
+    <meta property="og:image" content="__SHARE_IMAGE__">
+    <meta property="og:image:alt" content="Ein burgunderroter Weihnachtsumschlag mit Goldsiegel, umgeben von festlichem Tannengrün">
+    <meta name="twitter:card" content="summary_large_image">
+    <title>Frohe Weihnachten · Pflegedienst GRATIA GmbH</title>
+  </head>
+  <body>
+    <div class="experience" data-phase="intro">
+      <div class="backdrop" aria-hidden="true"></div>
+      <div class="greeting-backdrop" aria-hidden="true"></div>
+      <div id="world" class="world" aria-hidden="true"></div>
+      <canvas id="atmosphere" class="atmosphere" aria-hidden="true"></canvas>
+      <div class="frame" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+      <header class="masthead">
+        <div class="brand">
+          <div class="brand-copy"><span>GRATIA</span><small>Pflegedienst GmbH</small></div>
+        </div>
+        <div class="sound">
+          <button type="button" class="sound-toggle" aria-pressed="false" aria-expanded="false" aria-controls="sound-settings">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" aria-hidden="true"><path d="M9 18V6l11-2v12"/><ellipse cx="6" cy="18" rx="3" ry="2"/><ellipse cx="17" cy="16" rx="3" ry="2"/></svg><span>Ton aus</span>
+          </button>
+          <button type="button" class="volume-toggle" aria-label="Lautstärke einstellen" aria-expanded="false" aria-controls="sound-settings" hidden>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.35" aria-hidden="true"><path d="M3 7h6m4 0h8M3 17h10m4 0h4"/><circle cx="11" cy="7" r="2"/><circle cx="15" cy="17" r="2"/></svg>
+          </button>
+          <div class="sound-settings" id="sound-settings" hidden>
+            <label for="volume">Lautstärke</label><input id="volume" type="range" min="0" max="1" step=".05" value=".55">
+          </div>
+        </div>
+      </header>
+      <main>
+        <section class="intro" aria-labelledby="intro-title">
+          <div class="intro-copy">
+            <p class="eyebrow"><span aria-hidden="true">✦</span> Weihnachten 2026 <span aria-hidden="true">✦</span></p>
+            <h1 id="intro-title">Frohe <em>Weihnachten</em></h1>
+            <p class="dedication">Ein persönlicher Gruß des Teams der Pflegedienst GRATIA GmbH</p>
+          </div>
+          <div class="envelope-stage">
+            <div class="envelope" aria-hidden="true">
+              <div class="envelope-back"></div>
+              <div class="envelope-light"></div>
+              <div class="letter"><div class="letter-fold"></div><div class="letter-message"><span>✦</span><span>Frohe Weihnachten</span><span>2026 / 2027</span></div></div>
+              <div class="envelope-front"><i></i><i></i><i></i></div>
+              <div class="envelope-flap"><i></i></div>
+              <div class="envelope-inscription">GRATIA</div>
+              <div class="seal"><span>✦</span></div>
+            </div>
+            <button type="button" class="envelope-hit" aria-label="Umschlag öffnen" tabindex="-1"></button>
+          </div>
+          <button type="button" class="primary open"><span aria-hidden="true">✦</span> Weihnachtsgrüße öffnen</button>
+        </section>
+        <section class="greeting" aria-labelledby="greeting-title" hidden>
+          <div class="greeting-copy">
+            <p class="eyebrow reveal"><span aria-hidden="true">✦</span> Feiertagsgrüße</p>
+            <h2 class="reveal" id="greeting-title" tabindex="-1">Frohe <em>Weihnachten</em></h2>
+            <p class="greeting-subtitle reveal">und ein gesundes neues Jahr 2027</p>
+            <div class="greeting-lines">
+              <p class="reveal">Wir bedanken uns herzlich für die vertrauensvolle und wertvolle Zusammenarbeit im vergangenen Jahr.</p>
+              <p class="reveal">Wir wünschen Ihnen und Ihren Teams ein besinnliches Weihnachtsfest, erholsame Feiertage sowie Gesundheit, Glück und Erfolg im neuen Jahr.</p>
+              <p class="signature reveal">Ihr Team der Pflegedienst GRATIA GmbH</p>
+            </div>
+          </div>
+        </section>
+        <section class="finale" aria-labelledby="finale-title" hidden>
+          <div class="finale-year" aria-hidden="true">2027</div>
+          <div class="finale-copy">
+            <p class="eyebrow"><span aria-hidden="true">✦</span> Gesundheit. Glück. Erfolg. <span aria-hidden="true">✦</span></p>
+            <h2 id="finale-title" tabindex="-1">Ein wundervolles neues Jahr 2027!</h2>
+            <p class="final-brand">Pflegedienst GRATIA GmbH</p>
+            <button type="button" class="primary replay"><span aria-hidden="true">↻</span> Weihnachtsgrüße erneut erleben</button>
+            <a class="company-link" href="https://pflegedienstgratia.com">pflegedienstgratia.com</a>
+          </div>
+        </section>
+      </main>
+      <footer class="footer">
+        <ol class="chapters" aria-label="Abschnitte">
+          <li aria-current="step"><span></span>Der Umschlag</li>
+          <li><span></span>Der Weihnachtsgruß</li>
+          <li><span></span>Das neue Jahr</li>
+        </ol>
+        <div class="footer-actions">
+          <button type="button" class="text-button read-again" hidden>Weihnachtsgruß lesen</button>
+          <button type="button" class="text-button skip">Animation überspringen</button>
+        </div>
+      </footer>
+    </div>
+    <noscript><p class="noscript">Frohe Weihnachten und ein gesundes neues Jahr 2027 wünscht das Team der Pflegedienst GRATIA GmbH. Bitte aktivieren Sie JavaScript, um den Weihnachtsgruß zu öffnen.</p></noscript>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
